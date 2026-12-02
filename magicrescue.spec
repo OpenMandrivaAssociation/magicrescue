@@ -1,10 +1,10 @@
 Name:           magicrescue
 Version:        1.1.9
-Release:        4
+Release:        5
 Summary:        Tries to recover files
 License:        GPLv2+
 Group:          Archiving/Other
-URL:            https://jbj.rapanden.dk/magicrescue/
+URL:            https://github.com/jbj/magicrescue
 Source0:        http://jbj.rapanden.dk/magicrescue/release/%name-%version.tar.gz
 Conflicts:	safecat
 Requires:       binutils
