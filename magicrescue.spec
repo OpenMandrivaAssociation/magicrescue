@@ -1,8 +1,10 @@
+%global __requires_exclude ^perl\\((Gimp|laola\\.pl)\\)$
+
 Name:           magicrescue
 Version:        1.1.9
 Release:        5
 Summary:        Tries to recover files
-License:        GPLv2+
+License:        GPL-2.0-or-later
 Group:          Archiving/Other
 URL:            https://github.com/jbj/magicrescue
 Source0:        http://jbj.rapanden.dk/magicrescue/release/%name-%version.tar.gz
@@ -11,10 +13,6 @@ Requires:       binutils
 Requires:       gzip
 Requires:       mencoder
 Requires:	mpg123
-BuildRequires:	autoconf
-BuildRequires:	automake
-BuildRequires:	libtool-base
-BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires:  gdbm-devel
 BuildRoot:      %{_tmppath}/%{name}-%{version}-%{release}-root
